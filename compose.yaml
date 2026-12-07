@@ -1,0 +1,10 @@
+services:
+  task-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: task-api:lab
+    container_name: task-api-lab
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
